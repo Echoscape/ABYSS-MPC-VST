@@ -1,0 +1,17 @@
+{
+  "name": "Abyss",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "EAbs",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/abyss-arm32.so",
+  "file64": "VST/abyss-arm64.so",
+  "description": "Abyss: a subharmonic generator. Pitch-tracked subs one and two octaves down plus a rebuilt fundamental, shape, harmonics, Lo Boost, and Stereo, Mono, Mono Lows or Sub Only output.",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT"
+}
