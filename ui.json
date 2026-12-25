@@ -1,0 +1,124 @@
+{
+ "kit": {
+  "theme": "violet",
+  "accent": "ff28dcff"
+ },
+ "qlinkGroups": "rows",
+ "pages": [
+  {
+   "name": "MAIN",
+   "controls": [
+    {
+     "param": "Sub 1 Oct",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Sub 2 Oct",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Fund",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Sub Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Dry",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Shape",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Harmonics",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Tone",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Lo Boost",
+     "widget": "knob",
+     "polarity": "bipolar"
+    },
+    {
+     "param": "Lo Freq",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Out Mode",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Mono Below",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Output",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "DETECT",
+   "controls": [
+    {
+     "param": "Detect Low",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Detect High",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Attack",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Release",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Gate",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Glide",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Note",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  }
+ ],
+ "style": {
+  "background": "ff020a18",
+  "text": "ffebfaff",
+  "muted": "ff7fa8bc"
+ }
+}
