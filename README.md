@@ -6,7 +6,7 @@ Abyss: a subharmonic generator. Pitch-tracked subs one and two octaves down plus
 
 | | |
 |---|---|
-| ![DETECT](previews/Abyss_DETECT.png) |   |
+| ![MAIN](previews/Abyss_MAIN.png) | ![DETECT](previews/Abyss_DETECT.png) |
 
 ## Downloads (version 1.0.0)
 
